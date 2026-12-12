@@ -4,13 +4,13 @@ Written by the `Collect and publish` workflow; do not edit by hand.
 
 ## Collection status
 
-_Updated 2026-12-12 16:02 UTC._
+_Updated 2026-12-12 17:02 UTC._
 
 | | |
 |---|---|
-| Snapshots collected | **1,720** (6,846,640 rows) |
-| First / latest | 2026-10-02 10:42 / 2026-12-12 16:01 UTC |
-| Hours captured since the first snapshot | 1,704 of 1,711 (100%) |
+| Snapshots collected | **1,721** (6,850,736 rows) |
+| First / latest | 2026-10-02 10:42 / 2026-12-12 17:01 UTC |
+| Hours captured since the first snapshot | 1,705 of 1,712 (100%) |
 | Creators in the tracking panel | 30,000 |
 | Failed runs | 0 |
 
@@ -18,6 +18,7 @@ _Updated 2026-12-12 16:02 UTC._
 
 | Time (UTC) | Status | Top-list rows | Panel rows | Panel size | Notes |
 |---|---|---|---|---|---|
+| 2026-12-12 17:01 | ok | 2,000 | 2,096 | 30,000 |  |
 | 2026-12-12 16:01 | ok | 2,000 | 1,960 | 30,000 |  |
 | 2026-12-12 15:01 | ok | 2,000 | 1,929 | 30,000 |  |
 | 2026-12-12 14:01 | ok | 2,000 | 1,798 | 30,000 |  |
@@ -41,7 +42,6 @@ _Updated 2026-12-12 16:02 UTC._
 | 2026-12-11 21:00 | ok | 2,000 | 2,956 | 30,000 |  |
 | 2026-12-11 20:01 | ok | 2,000 | 3,002 | 30,000 |  |
 | 2026-12-11 19:01 | ok | 2,000 | 2,852 | 30,000 |  |
-| 2026-12-11 18:01 | ok | 2,000 | 2,607 | 30,000 |  |
 
 ## Layout
 
