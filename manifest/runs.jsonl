@@ -1921,3 +1921,4 @@
 {"snapshot_at": "2026-12-20T21:01:43.196827+00:00", "top_rows": 2000, "panel_rows": 2237, "panel_size": 30000, "rows": 4237, "errors": [], "warnings": [], "status": "ok", "path": "raw/twitch_streams/date=2026-12-20/2101.parquet"}
 {"snapshot_at": "2026-12-20T22:01:40.939423+00:00", "top_rows": 2000, "panel_rows": 2140, "panel_size": 30000, "rows": 4140, "errors": [], "warnings": [], "status": "ok", "path": "raw/twitch_streams/date=2026-12-20/2201.parquet"}
 {"snapshot_at": "2026-12-20T23:02:01.281799+00:00", "top_rows": 2000, "panel_rows": 1949, "panel_size": 30000, "rows": 3949, "errors": [], "warnings": [], "status": "ok", "path": "raw/twitch_streams/date=2026-12-20/2302.parquet"}
+{"snapshot_at": "2026-12-21T00:01:58.673989+00:00", "top_rows": 2000, "panel_rows": 1817, "panel_size": 30000, "rows": 3817, "errors": [], "warnings": [], "status": "ok", "path": "raw/twitch_streams/date=2026-12-21/0001.parquet"}
